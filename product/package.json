@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.171.1"
   },
   "overrides": {
     "undici": "7.30.2"
